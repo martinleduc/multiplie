@@ -1,4 +1,3 @@
-from inputimeout import inputimeout, TimeoutOccurred
 import numpy as np
 import time, sys
 import os
@@ -8,12 +7,12 @@ NN=12                           # Max de la table, 10 ou 12
 TT=30                           # Temps max par opération
 print()
 print()
-print("Bonjour, bienvenue au jeu MULTIPLO.")
+print("Bonjour, bienvenue au jeu MULTIPLIE.")
 print()
 
 
 
-x=int(inputimeout(prompt='Tu veux pratiquer quelle table ? ') )
+x=int(input('Tu veux pratiquer quelle table ? '))
 print()
 #print("D'accord. Tu auras un temps maximal de "+str(TT)+" secondes par exercice." )
 input("D'accord. Appuie sur ENTER pour commencer.")
@@ -46,8 +45,7 @@ for y in ys:
     ii+=1
     
     try:
-        #z=inputimeout(prompt="Numéro "+str(ii)+":\n "+str(x)+' x '+str(y)+' = ', timeout=TT)
-        z=inputimeout(prompt=str(x)+' x '+str(y)+' = ', timeout=TT) 
+        z=input(str(x)+' x '+str(y)+' = ') 
 
         if int(z) is int(x*y):
             print("Bravo !")
@@ -59,11 +57,6 @@ for y in ys:
             print()
             mauvais=mauvais+1
 
-
-    except TimeoutOccurred:
-        mauvais=mauvais+1        
-        print("Pas assez vite ! La réponse est "+str(x*y))
-        print()
     except:
         mauvais=mauvais+1
         print("Tu dois entrer un nombre. La réponse est "+str(x*y))
