@@ -65,16 +65,19 @@ ttotal=t1-t0                    # Calcul du temps
 
 
 note=int(100*bons/(bons+mauvais))
-
+tempsmoy=round(ttotal/NN,1)
 print("--------------------------------------------------")
 print("Table de "+str(x))
 
 print("Ta note est "+str(bons)+"/"+str(bons+mauvais)+" = "+str(note)+"%")
-print("Tu as passé en moyenne "+str(round(ttotal/NN,1))+" secondes par exercice.")
+print("Tu as passé en moyenne "+str(tempsmoy)+" secondes par exercice.")
 if note >= 60:
     print("Bravo, tu passes !")
 else:
     print("Échec et math. Désolé.")
 print()
+
+message="| Table de "+str(x)+" | "+str("{:3.0f}".format(note))+"% | Moyenne de "+str(tempsmoy)+" secondes |"
+print(message,file=open("score","a"))
 
 
