@@ -14,7 +14,6 @@ print()
 
 x=int(input('Tu veux pratiquer quelle table ? '))
 print()
-#print("D'accord. Tu auras un temps maximal de "+str(TT)+" secondes par exercice." )
 input("D'accord. Appuie sur ENTER pour commencer.")
 os.system('clear')
 print()
@@ -65,10 +64,12 @@ for y in ys:
 t1=time.perf_counter()          # Arrêt chrono
 ttotal=t1-t0                    # Calcul du temps 
 
-print("--------------------------------------------------")
-print()
 
 note=int(100*bons/(bons+mauvais))
+
+print("--------------------------------------------------")
+print("Table de "+str(x))
+
 print("Ta note est "+str(bons)+"/"+str(bons+mauvais)+" = "+str(note)+"%")
 print("Tu as passé en moyenne "+str(round(ttotal/NN,1))+" secondes par exercice.")
 if note >= 60:
