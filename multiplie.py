@@ -12,7 +12,8 @@ print()
 
 
 
-x=int(input('Tu veux pratiquer quelle table ? '))
+x=input('Tu veux pratiquer quelle table ? ')
+x=int(x)
 print()
 input("D'accord. Appuie sur ENTER pour commencer.")
 os.system('clear')
